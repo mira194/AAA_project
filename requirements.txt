@@ -2,11 +2,11 @@ numpy
 pandas
 matplotlib
 seaborn
+scipy
 scikit-learn
 imbalanced-learn
 xgboost
 lightgbm
 plotly
-scipy
 jupyter
 ipykernel
